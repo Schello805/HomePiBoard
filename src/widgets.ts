@@ -574,7 +574,7 @@ function editorMarkup(widget: DashboardWidget, index: number) {
   const urlLabel = widget.type === 'slideshow' ? 'Bild- und Video-URLs (eine pro Zeile)' : 'Inhalt / URL'
 
   const extraSettingField = widget.type === 'web'
-    ? `<label class="refresh-field" for="${controlId}-refresh">Aktualisierung<span>in Minuten (0 = aus)</span><input id="${controlId}-refresh" data-field="refreshIntervalMinutes" type="number" min="0" max="1440" value="${widget.refreshIntervalMinutes || 0}" /></label>`
+    ? `<label class="refresh-field" for="${controlId}-refresh">Webseite automatisch neu laden<span>Intervall in Minuten (0 = aus)</span><input id="${controlId}-refresh" data-field="refreshIntervalMinutes" type="number" min="0" max="1440" value="${widget.refreshIntervalMinutes || 0}" /></label>`
     : widget.type === 'slideshow'
       ? `<label class="interval-field" for="${controlId}-interval">Wechsel<span>in Sekunden</span><input id="${controlId}-interval" data-field="intervalSeconds" type="number" min="2" max="3600" value="${widget.intervalSeconds || 8}" /></label>`
       : ''

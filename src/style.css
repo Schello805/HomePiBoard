@@ -3973,13 +3973,18 @@ body.is-widget-dragging object {
 .signage-shell.theme-liquid-glass .widget,
 .admin-shell.theme-liquid-glass .widget-editor {
   border-radius: var(--glass-radius);
-  corner-shape: squircle;
   border: 1px solid rgba(255, 255, 255, 0.22);
   background: var(--glass-card-bg);
   backdrop-filter: blur(28px) saturate(190%);
   -webkit-backdrop-filter: blur(28px) saturate(190%);
   box-shadow: var(--glass-card-shadow);
   isolation: isolate;
+}
+
+/* Clip embedded pages and media as well as their backgrounds to the card. */
+.signage-shell.theme-liquid-glass .kiosk-widget {
+  overflow: hidden;
+  clip-path: inset(0 round var(--glass-radius));
 }
 
 /* Specular top rim light reflection */
